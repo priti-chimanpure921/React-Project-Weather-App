@@ -1,16 +1,24 @@
-# React + Vite
+# React-Project-Weather-App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A responsive weather application built with **React.js** that shows current weather information based on user input city.
 
-Currently, two official plugins are available:
+## 🌤️ About
+This project is a simple weather app that lets users search for any city and view its current weather. It uses a public weather API to fetch real-time data including temperature, weather conditions, and location.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+✔ Search weather by city  
+✔ Display current temperature, weather condition, and location  
+✔ Clean and responsive UI  
+✔ Built with React components and state
 
-## React Compiler
+## 🛠 Built With
+- **React** – JavaScript library for building UI  
+- **Vite** – Fast frontend tooling  
+- **CSS** – Styling for responsive layout  
+- **OpenWeather API** (or another public weather API) – For real-time weather data
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+```bash
+git clone https://github.com/priti-chimanpure921/React-Project-Weather-App.git
